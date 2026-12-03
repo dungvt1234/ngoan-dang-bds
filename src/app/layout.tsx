@@ -30,7 +30,7 @@ const script = Dancing_Script({
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#17202A",
+  themeColor: "#2F1008",
 };
 
 export const metadata: Metadata = {

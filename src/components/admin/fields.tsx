@@ -78,7 +78,7 @@ export function Check({
         type="checkbox"
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
-        className="h-5 w-5 accent-[#17202A]"
+        className="h-5 w-5 accent-[#4B291A]"
       />
       <span className="type-small font-medium text-primary">{label}</span>
     </label>
@@ -148,7 +148,7 @@ export function RowList({
                     type="checkbox"
                     checked={row[f.key] === true}
                     onChange={(e) => set(i, f.key, e.target.checked)}
-                    className="h-5 w-5 accent-[#17202A]"
+                    className="h-5 w-5 accent-[#4B291A]"
                   />
                   <span className="type-small text-secondary">{f.label}</span>
                 </label>

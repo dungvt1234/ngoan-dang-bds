@@ -42,7 +42,7 @@ export function Marquee() {
             <span className="text-ondark/70 text-xs tracking-[0.2em] uppercase px-8">
               {item}
             </span>
-            <span className="text-accent text-xs">•</span>
+            <span className="text-accent-ink text-xs">•</span>
           </span>
         ))}
       </div>

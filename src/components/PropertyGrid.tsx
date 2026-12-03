@@ -163,7 +163,7 @@ export function PropertyGrid({ projects }: { projects: Project[] }) {
               className="deck-card pointer-events-auto w-[60vw] sm:w-[320px] shrink-0 snap-center flex items-center justify-center rounded-2xl bg-ink text-ondark group"
             >
               <div className="text-center p-8">
-                <p className="text-accent text-sm tracking-widest uppercase mb-3">Xem tất cả</p>
+                <p className="text-accent-ink text-sm tracking-widest uppercase mb-3">Xem tất cả</p>
                 <h3 className="font-display text-3xl leading-tight mb-4">
                   Mọi phân tích
                   <br />

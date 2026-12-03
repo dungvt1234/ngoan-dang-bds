@@ -35,7 +35,7 @@ export function SiteHeader({
 
   return (
     <header
-      className="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-page/90 backdrop-blur-md shadow-[0_1px_0_rgba(16,42,67,0.08)] py-3"
+      className="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-page/90 backdrop-blur-md shadow-[0_1px_0_rgba(94,51,26,0.12)] py-3"
     >
       <div className="max-w-[1200px] mx-auto px-5 md:px-8 flex items-center justify-between">
         {/* Wordmark text (tạm thay logo ảnh) */}

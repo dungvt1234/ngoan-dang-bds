@@ -1,29 +1,29 @@
 @import "tailwindcss";
 
-/* ================= FOUNDATION TOKENS (Ngoan Đặng — Luxury Coastal Editorial) ================ */
+/* ================= FOUNDATION TOKENS (Ngoan Đặng — Warm Luxury Coastal Editorial) ================ */
 @theme {
   /* Họ font: next/font nạp qua --font-display-face / --font-sans-face trong layout. */
   --font-display: var(--font-display-face), "Georgia", serif;
   --font-sans: var(--font-sans-face), system-ui, sans-serif;
   --font-script: var(--font-script-face), cursive;
 
-  /* Semantic colors — component chỉ dùng token, không hard-code HEX. */
-  --color-page: #FFFFFF;        /* bg-page: trắng tinh */
-  --color-clean: #FFFFFF;       /* bg-clean: vùng cần thoáng (bài viết, bảng, form) */
-  --color-muted: #F0F2F5;       /* bg-muted: band listing, filter, quote (xám lạnh) */
-  --color-dark: #102A43;        /* bg-dark: deep navy — 1 dark section/page */
-  --color-ink: #17202A;         /* bg-ink: charcoal — footer, campaign hero */
+  /* Semantic colors — đồng bộ tông kem ấm, đồng & nâu espresso (Solina Signature palette). */
+  --color-page: #F8F0E0;        /* bg-page: kem ấm (cream ivory) */
+  --color-clean: #FFFAF0;       /* bg-clean: ngà ấm sáng cho card, bài viết, bảng, form */
+  --color-muted: #EFE2CC;       /* bg-muted: giấy parchment ấm cho band xen kẽ */
+  --color-dark: #3E1C10;        /* bg-dark: espresso đậm — dark section/page */
+  --color-ink: #2F1008;         /* bg-ink: espresso sâu — footer, campaign hero */
 
-  --color-primary: #17202A;     /* text-primary: headline, body chính */
-  --color-secondary: #486581;   /* text-secondary: mô tả phụ, metadata */
-  --color-mute: #667085;        /* text-muted: caption, placeholder, timestamp */
-  --color-ondark: #FFFFFF;      /* text-on-dark: chữ trên navy/charcoal */
+  --color-primary: #4B291A;     /* text-primary: nâu espresso cho headline, body chính */
+  --color-secondary: #745B4E;   /* text-secondary: nâu taupe ấm cho mô tả phụ, metadata */
+  --color-mute: #8A6F60;        /* text-muted: nâu xám ấm cho caption, placeholder, timestamp */
+  --color-ondark: #F8F0E0;      /* text-on-dark: kem ấm trên nền espresso */
 
-  --color-soft: rgba(16, 42, 67, 0.12); /* border-soft: divider, card border, table */
+  --color-soft: rgba(94, 51, 26, 0.18); /* border-soft: divider, card border, table */
 
-  --color-accent: #C6A15B;            /* accent: champagne gold — badge, kicker, CTA */
-  --color-accent-hover: #A98542;      /* accent-hover: gold đậm khi hover */
-  --color-accent-ink: #C6A15B;        /* text-accent-ink: gold trên nền tối */
+  --color-accent: #C99A5B;            /* accent: vàng đồng ấm — badge, kicker, CTA */
+  --color-accent-hover: #A87243;      /* accent-hover: đồng ánh hổ phách khi hover */
+  --color-accent-ink: #EBD3A6;        /* text-accent-ink: vàng champagne trên nền tối */
 
   --color-ok: #2F6B4F;    /* status-ok: pháp lý rõ ràng, milestone xong */
   --color-warn: #B7791F;  /* status-warn: đang hoàn thiện, cần lưu ý */
@@ -32,12 +32,12 @@
   /* LEGACY ALIAS — component cinematic đời Verdant dùng các token này.
      Map về palette Ngoan Đặng (hoặc giữ gốc ở chỗ là signature look).
      Xóa dần khi từng component được rewrite. */
-  --color-offwhite: #F8F6F1;
-  --color-charcoal: #17202A;
-  --color-bluegray: #486581;
-  --color-amber: #C6A15B;
-  --color-glass: rgba(255, 255, 255, 0.85);
-  --color-glass-border: rgba(255, 255, 255, 0.18);
+  --color-offwhite: #F8F0E0;
+  --color-charcoal: #2F1008;
+  --color-bluegray: #745B4E;
+  --color-amber: #C99A5B;
+  --color-glass: rgba(248, 240, 224, 0.85);
+  --color-glass-border: rgba(94, 51, 26, 0.18);
 }
 
 /* Spacing scale (Tailwind v4 sinh động từ --spacing 0.25rem — mọi số trong scale
@@ -210,31 +210,31 @@ body {
 
 /* ====== GLASSMORPHISM ====== */
 .glass {
-  background: rgba(248, 246, 241, 0.72);
+  background: rgba(248, 240, 224, 0.78);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(94, 51, 26, 0.14);
 }
 
 .glass-dark {
-  background: rgba(15, 26, 36, 0.72);
+  background: rgba(47, 16, 8, 0.78);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(235, 211, 166, 0.14);
 }
 
 /* ====== CARDS ====== */
 .card-spatial {
   border-radius: 24px;
   overflow: hidden;
-  box-shadow: 0 32px 64px -16px rgba(16, 42, 67, 0.24);
+  box-shadow: 0 32px 64px -16px rgba(47, 16, 8, 0.22);
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
               box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .card-spatial:hover {
   transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 48px 80px -20px rgba(26, 35, 50, 0.32);
+  box-shadow: 0 48px 80px -20px rgba(47, 16, 8, 0.30);
 }
 
 /* ====== ANIMATIONS ====== */

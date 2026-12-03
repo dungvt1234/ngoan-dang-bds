@@ -23,7 +23,7 @@ export function CTA() {
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
             <Reveal>
             <div>
-              <p className="type-kicker text-accent mb-4">Cần trao đổi về một dự án?</p>
+              <p className="type-kicker text-accent-ink mb-4">Cần trao đổi về một dự án?</p>
               <h2 id="cta-heading" className="font-display text-ondark font-semibold text-[1.75rem] md:text-[2.5rem] leading-tight">
                 Tôi sẵn sàng lắng nghe và hỗ trợ bạn.
               </h2>

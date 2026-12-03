@@ -23,7 +23,7 @@ interface FragmentRevealProps {
 export function FragmentReveal({
   children,
   slats = 8,
-  coverColor = "#EFEAE2",
+  coverColor = "#EFE2CC",
   className = "",
 }: FragmentRevealProps) {
   const rootRef = useRef<HTMLDivElement>(null);
