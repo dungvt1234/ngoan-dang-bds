@@ -4,7 +4,6 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
-import { Preloader } from "./Preloader";
 import type { Project } from "@/types/content";
 
 const AUTOPLAY_MS = 5000;
@@ -33,13 +32,11 @@ export function HomeProjectHero({ projects }: { projects: Project[] }) {
   const p = items[index];
 
   return (
-    <>
-      <Preloader brand="Ngoan Đặng" sub="BĐS dự án Vũng Tàu" />
-      <section
-        aria-labelledby="project-hero-heading"
-        aria-roledescription="carousel"
-        className="relative bg-page text-primary pt-6 md:pt-8 pb-6 md:pb-8"
-      >
+    <section
+      aria-labelledby="project-hero-heading"
+      aria-roledescription="carousel"
+      className="relative bg-page text-primary pt-6 md:pt-8 pb-6 md:pb-8"
+    >
         <Container>
           <div
             className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center rounded-[28px] border border-soft bg-clean p-6 md:p-10 shadow-xl overflow-hidden"
@@ -172,6 +169,5 @@ export function HomeProjectHero({ projects }: { projects: Project[] }) {
           </div>
         </Container>
       </section>
-    </>
   );
 }

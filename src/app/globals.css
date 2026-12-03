@@ -340,7 +340,7 @@ body {
 }
 
 /* Mobile: tắt hiệu ứng vô hạn (drift hero, hint cuộn) để mượt + tiết kiệm pin.
-   Giữ reveal 1 lần và preloader ngắn. Đặt sau rule gốc để thắng cascade. */
+   Giữ reveal 1 lần. Đặt sau rule gốc để thắng cascade. */
 @media (max-width: 767px) {
   .hero-drift {
     animation: none;
@@ -348,36 +348,6 @@ body {
   .scroll-hint-line > span {
     animation: none;
   }
-}
-@keyframes preloader-dismiss {
-  to {
-    transform: translateY(-100%);
-    visibility: hidden;
-  }
-}
-
-.cine-preloader-css {
-  animation: preloader-dismiss 0.8s cubic-bezier(0.7, 0, 0.3, 1) 3.5s forwards;
-}
-
-/* Hiệu ứng chờ thuần CSS: thanh trượt vô định + chữ N mờ nhịp thở.
-   Chạy ngay từ first paint, không cần JS. */
-@keyframes preload-slide {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(300%); }
-}
-
-.preload-bar {
-  animation: preload-slide 1.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
-}
-
-@keyframes preload-breathe {
-  0%, 100% { opacity: 0.45; }
-  50% { opacity: 1; }
-}
-
-.preload-mark {
-  animation: preload-breathe 2s ease-in-out infinite;
 }
 
 .animate-float {
